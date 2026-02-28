@@ -1,0 +1,11 @@
+{
+  "port": 8180,
+  "admin_port": 8081,
+  "strategy": "round-robin",
+  "health_check_interval": 30,
+  "backends": [
+    "http://localhost:8082",
+    "http://localhost:8083",
+    "http://localhost:8084"
+  ]
+}
